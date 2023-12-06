@@ -11,7 +11,7 @@
    - git commit
 6. Обяснете следните команди
    - git pull
-   - git branch
+   - git push
 7. Обяснете следните команди
    - git branch
    - git checkout
