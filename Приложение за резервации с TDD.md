@@ -139,3 +139,5 @@ export class AppointmentService {
 [ ] The end time should be after the start time
 [ ] The patientId should be validated
 ```
+
+[Хранилище с кода](https://github.com/yordan-vladov/nest-tdd)
